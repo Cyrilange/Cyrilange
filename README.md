@@ -3,7 +3,7 @@
 
   <h1>Hey there, I'm Cyril Salamite 👋</h1>
   
-  <p><strong>Software Engineer | Full-Stack & Backend Developer</strong></p>
+  <p><strong>Software Engineer | Full-Stack & AI Developer</strong></p>
 
   [![csalamit's 42 stats](https://badge.mediaplus.ma/greenbinary/csalamit?1337Badge=off&UM6P=off)](https://github.com/oakoudad/badge42)
 
