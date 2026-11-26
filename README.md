@@ -7,7 +7,7 @@
 
   [![csalamit's 42 stats](https://badge.mediaplus.ma/greenbinary/csalamit?1337Badge=off&UM6P=off)](https://github.com/oakoudad/badge42)
 
-  <p>🚀 Graduate from the <strong>42 Network Common Core</strong>. Passionate about software architecture, low-level systems programming, and full-stack web applications. Fast learner, autonomous, and driven by complex problem-solving.</p>
+  <p>🚀 Graduate from the <strong>42 Network Common Core</strong>. Passionate about software architecture, Data and AI applications. Fast learner, autonomous, and driven by complex problem-solving.</p>
 
   ---
 </div>
